@@ -1,0 +1,24 @@
+{
+  "comparison": "Two complete runs of the frozen protocol, re-executed in separate output directories with the same seeds. Raw comparison uses the exact uncompressed bytes; the derived files use the stored bytes.",
+  "workers_on_replay": 4,
+  "raw_files_matching": 7,
+  "analysis_files_matching": 6,
+  "raw_sha256": {
+    "exact.csv.gz": "75a11eb3bb11d44c7bdcc9ec46390e4c7e5f017ee976030946c2915fbd899817",
+    "pairs.csv.gz": "854c96a268841705aa8f2c0a6b19dd3e147ea89a3fc15be7baa58e7a43aaac53",
+    "plans.jsonl.gz": "48225ad2cbeb139d6fc1796a1cb80a61d1d7a2d2344f7e83e4369a09bbb130be",
+    "profile_qualification.csv": "79ae46e95449f1a09e87f3c3cb287e5958b996d666a73cd861a5c5b4a8816c8e",
+    "requests.csv.gz": "84a821eea2e48d6b5c9051bc6a87ff9c1755204e287bb34636fbcaa9c061231b",
+    "sweep.csv.gz": "d8fdf776f805e38e2a43402bcb7d711811efd4060df8f4caa907e0d03f8c4d9d",
+    "verification.json": "4e34a8f41a973957e79306b1a27e772fd34795198f91d3ee0d6b79a3c4c67806"
+  },
+  "analysis_sha256": {
+    "deadline_changes.csv": "58ea5ed14a0d7dc1cba2f182f314b3904ec022b52fce0230be0c0ffe73577bc1",
+    "exact_summary.csv": "4064b2ab4997389ffb5af315670bc66f06acd66c7a4c8a8b0c4e8754aa3880e5",
+    "primary_and_decomposition.csv": "332153c7c8c0451d8fe729575721083fa40be18c2d95963023704765993ce73a",
+    "request_transitions.csv": "f3e29a027f99671738440f4b3e5466cc0ca8daad4bf40353cee7b689b5c439f0",
+    "summary.json": "8badd8dc9799bc87101c88b74981f5c92b4a228a48feedda4dc22370e4cda23a",
+    "validity_sweep.csv": "12be65db5caa9186a3548a0eb06f4c59783ed202076f27ccac197e269ee629f0"
+  },
+  "disagreements": 0
+}

@@ -1,0 +1,2342 @@
+{
+  "primary": {
+    "1": {
+      "pairs": 864,
+      "graphs": 144,
+      "stage_requests": 10368,
+      "first_count": 32,
+      "seq_count": 67,
+      "better_count": 149,
+      "equal_count": 655,
+      "worse_count": 60,
+      "exposed_pairs": 757,
+      "saving_pct_of_mean": 2.777308666615491,
+      "metrics": {
+        "loss_saved": {
+          "mean": 2.09375,
+          "lo": 1.5566840277777771,
+          "hi": 2.6227719907407394
+        },
+        "on_pp": {
+          "mean": 1.051311728395062,
+          "lo": 0.7426697530864198,
+          "hi": 1.3599537037037035
+        },
+        "completion_pp": {
+          "mean": 0.935570987654321,
+          "lo": 0.7040895061728395,
+          "hi": 1.1670524691358026
+        },
+        "changed_first": {
+          "mean": 0.037037037037037035,
+          "lo": 0.02430555555555555,
+          "hi": 0.05092592592592591
+        },
+        "changed_sequence": {
+          "mean": 0.0775462962962963,
+          "lo": 0.06134259259259255,
+          "hi": 0.09374999999999996
+        },
+        "physical": {
+          "mean": 2.25,
+          "lo": 1.7511574074074063,
+          "hi": 2.7546585648148136
+        },
+        "routing": {
+          "mean": 3.0839528461809902e-18,
+          "lo": -0.05671296296296296,
+          "hi": 0.05092592592592591
+        },
+        "repair_response": {
+          "mean": -0.15625,
+          "lo": -0.38773148148148145,
+          "hi": 0.06252893518518476
+        },
+        "decision_response": {
+          "mean": -0.15625,
+          "lo": -0.39351851851851866,
+          "hi": 0.07754629629629628
+        },
+        "any_gate_change": {
+          "mean": 0.8761574074074074,
+          "lo": 0.8553240740740742,
+          "hi": 0.8946759259259258
+        },
+        "more_loss": {
+          "mean": 0.06944444444444445,
+          "lo": 0.0532407407407407,
+          "hi": 0.08564814814814814
+        },
+        "equal_loss": {
+          "mean": 0.758101851851852,
+          "lo": 0.7280092592592593,
+          "hi": 0.7881944444444442
+        },
+        "less_loss": {
+          "mean": 0.1724537037037037,
+          "lo": 0.14583333333333331,
+          "hi": 0.19907407407407407
+        },
+        "S_cost": {
+          "mean": 75.38773148148148,
+          "lo": 72.60924479166664,
+          "hi": 78.1644675925926
+        },
+        "F_cost": {
+          "mean": 73.13773148148148,
+          "lo": 70.4622974537037,
+          "hi": 75.83165509259258
+        },
+        "C_cost": {
+          "mean": 73.13773148148148,
+          "lo": 70.44432870370373,
+          "hi": 75.82296006944445
+        },
+        "L_cost": {
+          "mean": 73.29398148148147,
+          "lo": 70.59991319444444,
+          "hi": 75.9803385416667
+        },
+        "S_on_pct": {
+          "mean": 59.7608024691358,
+          "lo": 58.3523823302469,
+          "hi": 61.21720679012347
+        },
+        "L_on_pct": {
+          "mean": 60.81211419753087,
+          "lo": 59.43287037037036,
+          "hi": 62.22029320987655
+        },
+        "S_done_pct": {
+          "mean": 77.5366512345679,
+          "lo": 76.39853395061728,
+          "hi": 78.66512345679011
+        },
+        "L_done_pct": {
+          "mean": 78.47222222222223,
+          "lo": 77.35339506172839,
+          "hi": 79.59129050925928
+        },
+        "S_alt": {
+          "mean": 0.2847222222222222,
+          "lo": 0.24999999999999994,
+          "hi": 0.32175925925925924
+        },
+        "L_alt": {
+          "mean": 0.5358796296296295,
+          "lo": 0.486111111111111,
+          "hi": 0.5868055555555551
+        },
+        "newly_eligible": {
+          "mean": 1.984953703703704,
+          "lo": 1.8958333333333333,
+          "hi": 2.0717592592592595
+        },
+        "S_rmax": {
+          "mean": 25.99074074074074,
+          "lo": 25.71987847222222,
+          "hi": 26.259317129629633
+        },
+        "L_rmax": {
+          "mean": 25.99074074074074,
+          "lo": 25.71987847222222,
+          "hi": 26.259317129629633
+        }
+      }
+    },
+    "2": {
+      "pairs": 864,
+      "graphs": 144,
+      "stage_requests": 10368,
+      "first_count": 29,
+      "seq_count": 41,
+      "better_count": 112,
+      "equal_count": 693,
+      "worse_count": 59,
+      "exposed_pairs": 757,
+      "saving_pct_of_mean": 2.581247084434769,
+      "metrics": {
+        "loss_saved": {
+          "mean": 1.1527777777777777,
+          "lo": 0.8055266203703703,
+          "hi": 1.5347222222222212
+        },
+        "on_pp": {
+          "mean": 0.9452160493827161,
+          "lo": 0.6944444444444444,
+          "hi": 1.2152777777777775
+        },
+        "completion_pp": {
+          "mean": 0.43402777777777785,
+          "lo": 0.27970679012345673,
+          "hi": 0.607638888888889
+        },
+        "changed_first": {
+          "mean": 0.03356481481481481,
+          "lo": 0.021990740740740734,
+          "hi": 0.04629629629629627
+        },
+        "changed_sequence": {
+          "mean": 0.04745370370370369,
+          "lo": 0.033564814814814804,
+          "hi": 0.06134259259259256
+        },
+        "physical": {
+          "mean": 1.0995370370370372,
+          "lo": 0.7928240740740744,
+          "hi": 1.4190104166666662
+        },
+        "routing": {
+          "mean": 0.06597222222222221,
+          "lo": -0.024305555555555577,
+          "hi": 0.1643518518518519
+        },
+        "repair_response": {
+          "mean": -0.012731481481481479,
+          "lo": -0.15856481481481483,
+          "hi": 0.1423900462962959
+        },
+        "decision_response": {
+          "mean": 0.05324074074074076,
+          "lo": -0.11808449074074072,
+          "hi": 0.23958333333333334
+        },
+        "any_gate_change": {
+          "mean": 0.8761574074074074,
+          "lo": 0.8553240740740742,
+          "hi": 0.8946759259259258
+        },
+        "more_loss": {
+          "mean": 0.06828703703703703,
+          "lo": 0.052083333333333294,
+          "hi": 0.08564814814814811
+        },
+        "equal_loss": {
+          "mean": 0.8020833333333334,
+          "lo": 0.7766203703703702,
+          "hi": 0.8275462962962962
+        },
+        "less_loss": {
+          "mean": 0.12962962962962962,
+          "lo": 0.1076388888888889,
+          "hi": 0.15277777777777773
+        },
+        "S_cost": {
+          "mean": 44.65972222222222,
+          "lo": 42.871469907407416,
+          "hi": 46.41497395833333
+        },
+        "F_cost": {
+          "mean": 43.56018518518518,
+          "lo": 41.780034722222226,
+          "hi": 45.2617042824074
+        },
+        "C_cost": {
+          "mean": 43.49421296296296,
+          "lo": 41.73708043981481,
+          "hi": 45.19862557870371
+        },
+        "L_cost": {
+          "mean": 43.50694444444444,
+          "lo": 41.74301215277779,
+          "hi": 45.248857060185195
+        },
+        "S_on_pct": {
+          "mean": 70.67901234567901,
+          "lo": 69.49266975308639,
+          "hi": 71.92346643518519
+        },
+        "L_on_pct": {
+          "mean": 71.62422839506173,
+          "lo": 70.46682098765432,
+          "hi": 72.8298611111111
+        },
+        "S_done_pct": {
+          "mean": 90.75038580246913,
+          "lo": 90.07523148148145,
+          "hi": 91.43518518518516
+        },
+        "L_done_pct": {
+          "mean": 91.18441358024691,
+          "lo": 90.53795331790121,
+          "hi": 91.86921296296295
+        },
+        "S_alt": {
+          "mean": 0.21875,
+          "lo": 0.18981481481481485,
+          "hi": 0.2488425925925926
+        },
+        "L_alt": {
+          "mean": 0.4097222222222222,
+          "lo": 0.3738425925925924,
+          "hi": 0.4467592592592592
+        },
+        "newly_eligible": {
+          "mean": 1.984953703703704,
+          "lo": 1.8958333333333333,
+          "hi": 2.0717592592592595
+        },
+        "S_rmax": {
+          "mean": 14.59259259259259,
+          "lo": 14.443258101851853,
+          "hi": 14.74652777777778
+        },
+        "L_rmax": {
+          "mean": 14.590277777777779,
+          "lo": 14.43518518518519,
+          "hi": 14.745399305555564
+        }
+      }
+    }
+  },
+  "interaction": {
+    "loss_saved_1minus2": {
+      "mean": 0.9409722222222222,
+      "lo": 0.4907407407407407,
+      "hi": 1.4016203703703707
+    },
+    "on_pp_1minus2": {
+      "mean": 0.10609567901234568,
+      "lo": -0.1832561728395062,
+      "hi": 0.3954475308641975
+    },
+    "completion_pp_1minus2": {
+      "mean": 0.5015432098765432,
+      "lo": 0.28935185185185175,
+      "hi": 0.7233796296296297
+    }
+  },
+  "dose": [
+    {
+      "crews": 1,
+      "life": 120,
+      "qualified_profiles": 0,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 0.0,
+      "mean_cost": 78.23958333333333,
+      "on_pct": 58.3912037037037,
+      "completion_pct": 76.26350308641976,
+      "saved_vs180": -2.851851851851852,
+      "lo": -3.405092592592593,
+      "hi": -2.306712962962963
+    },
+    {
+      "crews": 1,
+      "life": 140,
+      "qualified_profiles": 4,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 2.0,
+      "mean_cost": 75.38773148148148,
+      "on_pct": 59.760802469135804,
+      "completion_pct": 77.53665123456791,
+      "saved_vs180": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    {
+      "crews": 1,
+      "life": 180,
+      "qualified_profiles": 4,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 2.0,
+      "mean_cost": 75.38773148148148,
+      "on_pct": 59.760802469135804,
+      "completion_pct": 77.53665123456791,
+      "saved_vs180": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    {
+      "crews": 1,
+      "life": 200,
+      "qualified_profiles": 8,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 3.984953703703704,
+      "mean_cost": 73.29398148148148,
+      "on_pct": 60.81211419753087,
+      "completion_pct": 78.47222222222223,
+      "saved_vs180": 2.09375,
+      "lo": 1.556684027777778,
+      "hi": 2.622771990740739
+    },
+    {
+      "crews": 1,
+      "life": 380,
+      "qualified_profiles": 8,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 3.984953703703704,
+      "mean_cost": 73.29398148148148,
+      "on_pct": 60.81211419753087,
+      "completion_pct": 78.47222222222223,
+      "saved_vs180": 2.09375,
+      "lo": 1.556684027777778,
+      "hi": 2.622771990740739
+    },
+    {
+      "crews": 1,
+      "life": 390,
+      "qualified_profiles": 12,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 5.97800925925926,
+      "mean_cost": 70.80671296296296,
+      "on_pct": 62.027391975308646,
+      "completion_pct": 79.61033950617283,
+      "saved_vs180": 4.581018518518518,
+      "lo": 3.866869212962963,
+      "hi": 5.310185185185185
+    },
+    {
+      "crews": 1,
+      "life": 450,
+      "qualified_profiles": 16,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 7.972222222222222,
+      "mean_cost": 68.61226851851852,
+      "on_pct": 63.11728395061728,
+      "completion_pct": 80.55555555555556,
+      "saved_vs180": 6.775462962962964,
+      "lo": 5.962934027777778,
+      "hi": 7.616956018518518
+    },
+    {
+      "crews": 1,
+      "life": 640,
+      "qualified_profiles": 20,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 9.961805555555555,
+      "mean_cost": 66.74537037037037,
+      "on_pct": 64.02391975308642,
+      "completion_pct": 81.45254629629629,
+      "saved_vs180": 8.64236111111111,
+      "lo": 7.67824074074074,
+      "hi": 9.634490740740736
+    },
+    {
+      "crews": 1,
+      "life": 700,
+      "qualified_profiles": 24,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 12.018518518518519,
+      "mean_cost": 64.52430555555556,
+      "on_pct": 64.75694444444444,
+      "completion_pct": 82.52314814814815,
+      "saved_vs180": 10.863425925925927,
+      "lo": 9.841406249999999,
+      "hi": 11.924797453703702
+    },
+    {
+      "crews": 2,
+      "life": 120,
+      "qualified_profiles": 0,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 0.0,
+      "mean_cost": 45.66898148148148,
+      "on_pct": 69.57947530864197,
+      "completion_pct": 90.38387345679011,
+      "saved_vs180": -1.009259259259259,
+      "lo": -1.291666666666666,
+      "hi": -0.75462962962963
+    },
+    {
+      "crews": 2,
+      "life": 140,
+      "qualified_profiles": 4,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 2.0,
+      "mean_cost": 44.65972222222222,
+      "on_pct": 70.67901234567901,
+      "completion_pct": 90.75038580246915,
+      "saved_vs180": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    {
+      "crews": 2,
+      "life": 180,
+      "qualified_profiles": 4,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 2.0,
+      "mean_cost": 44.65972222222222,
+      "on_pct": 70.67901234567901,
+      "completion_pct": 90.75038580246915,
+      "saved_vs180": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    {
+      "crews": 2,
+      "life": 200,
+      "qualified_profiles": 8,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 3.984953703703704,
+      "mean_cost": 43.50694444444444,
+      "on_pct": 71.62422839506172,
+      "completion_pct": 91.18441358024693,
+      "saved_vs180": 1.152777777777778,
+      "lo": 0.80552662037037,
+      "hi": 1.534722222222222
+    },
+    {
+      "crews": 2,
+      "life": 380,
+      "qualified_profiles": 8,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 3.984953703703704,
+      "mean_cost": 43.50694444444444,
+      "on_pct": 71.62422839506172,
+      "completion_pct": 91.18441358024693,
+      "saved_vs180": 1.152777777777778,
+      "lo": 0.80552662037037,
+      "hi": 1.534722222222222
+    },
+    {
+      "crews": 2,
+      "life": 390,
+      "qualified_profiles": 12,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 5.97800925925926,
+      "mean_cost": 42.35300925925926,
+      "on_pct": 72.4440586419753,
+      "completion_pct": 91.69560185185185,
+      "saved_vs180": 2.306712962962963,
+      "lo": 1.842563657407407,
+      "hi": 2.782465277777777
+    },
+    {
+      "crews": 2,
+      "life": 450,
+      "qualified_profiles": 16,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 7.972222222222222,
+      "mean_cost": 41.304398148148145,
+      "on_pct": 73.0806327160494,
+      "completion_pct": 92.1489197530864,
+      "saved_vs180": 3.355324074074074,
+      "lo": 2.830931712962962,
+      "hi": 3.888888888888888
+    },
+    {
+      "crews": 2,
+      "life": 640,
+      "qualified_profiles": 20,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 9.961805555555555,
+      "mean_cost": 40.635416666666664,
+      "on_pct": 73.66898148148148,
+      "completion_pct": 92.45756172839505,
+      "saved_vs180": 4.024305555555555,
+      "lo": 3.446614583333333,
+      "hi": 4.638946759259258
+    },
+    {
+      "crews": 2,
+      "life": 700,
+      "qualified_profiles": 24,
+      "total_profiles": 48,
+      "mean_eligible_interfaces": 12.018518518518519,
+      "mean_cost": 39.77777777777778,
+      "on_pct": 74.37307098765433,
+      "completion_pct": 92.80478395061729,
+      "saved_vs180": 4.881944444444445,
+      "lo": 4.244212962962964,
+      "hi": 5.547453703703704
+    }
+  ],
+  "transitions": [
+    {
+      "crews": 1,
+      "short_state": "on_time",
+      "long_state": "on_time",
+      "requests": 6132,
+      "percent_all_requests": 59.14351851851852
+    },
+    {
+      "crews": 1,
+      "short_state": "on_time",
+      "long_state": "late",
+      "requests": 44,
+      "percent_all_requests": 0.424382716049383
+    },
+    {
+      "crews": 1,
+      "short_state": "on_time",
+      "long_state": "cancelled",
+      "requests": 20,
+      "percent_all_requests": 0.192901234567901
+    },
+    {
+      "crews": 1,
+      "short_state": "late",
+      "long_state": "on_time",
+      "requests": 101,
+      "percent_all_requests": 0.974151234567901
+    },
+    {
+      "crews": 1,
+      "short_state": "late",
+      "long_state": "late",
+      "requests": 1723,
+      "percent_all_requests": 16.61844135802469
+    },
+    {
+      "crews": 1,
+      "short_state": "late",
+      "long_state": "cancelled",
+      "requests": 19,
+      "percent_all_requests": 0.183256172839506
+    },
+    {
+      "crews": 1,
+      "short_state": "cancelled",
+      "long_state": "on_time",
+      "requests": 72,
+      "percent_all_requests": 0.694444444444444
+    },
+    {
+      "crews": 1,
+      "short_state": "cancelled",
+      "long_state": "late",
+      "requests": 64,
+      "percent_all_requests": 0.617283950617284
+    },
+    {
+      "crews": 1,
+      "short_state": "cancelled",
+      "long_state": "cancelled",
+      "requests": 2193,
+      "percent_all_requests": 21.15162037037037
+    },
+    {
+      "crews": 2,
+      "short_state": "on_time",
+      "long_state": "on_time",
+      "requests": 7302,
+      "percent_all_requests": 70.42824074074075
+    },
+    {
+      "crews": 2,
+      "short_state": "on_time",
+      "long_state": "late",
+      "requests": 25,
+      "percent_all_requests": 0.241126543209877
+    },
+    {
+      "crews": 2,
+      "short_state": "on_time",
+      "long_state": "cancelled",
+      "requests": 1,
+      "percent_all_requests": 0.009645061728395
+    },
+    {
+      "crews": 2,
+      "short_state": "late",
+      "long_state": "on_time",
+      "requests": 104,
+      "percent_all_requests": 1.003086419753086
+    },
+    {
+      "crews": 2,
+      "short_state": "late",
+      "long_state": "late",
+      "requests": 1963,
+      "percent_all_requests": 18.933256172839506
+    },
+    {
+      "crews": 2,
+      "short_state": "late",
+      "long_state": "cancelled",
+      "requests": 14,
+      "percent_all_requests": 0.135030864197531
+    },
+    {
+      "crews": 2,
+      "short_state": "cancelled",
+      "long_state": "on_time",
+      "requests": 20,
+      "percent_all_requests": 0.192901234567901
+    },
+    {
+      "crews": 2,
+      "short_state": "cancelled",
+      "long_state": "late",
+      "requests": 40,
+      "percent_all_requests": 0.385802469135802
+    },
+    {
+      "crews": 2,
+      "short_state": "cancelled",
+      "long_state": "cancelled",
+      "requests": 899,
+      "percent_all_requests": 8.67091049382716
+    }
+  ],
+  "deadline": [
+    {
+      "crews": 1,
+      "metric": "new_on_time",
+      "count": 173,
+      "all_jobs": 10368,
+      "own_gate_new": 139,
+      "no_own_gate_change": 34
+    },
+    {
+      "crews": 1,
+      "metric": "lost_on_time",
+      "count": 64,
+      "all_jobs": 10368,
+      "own_gate_new": 5,
+      "no_own_gate_change": 59
+    },
+    {
+      "crews": 1,
+      "metric": "newly_completed",
+      "count": 136,
+      "all_jobs": 10368,
+      "own_gate_new": 104,
+      "no_own_gate_change": 32
+    },
+    {
+      "crews": 1,
+      "metric": "newly_cancelled",
+      "count": 39,
+      "all_jobs": 10368,
+      "own_gate_new": 4,
+      "no_own_gate_change": 35
+    },
+    {
+      "crews": 2,
+      "metric": "new_on_time",
+      "count": 124,
+      "all_jobs": 10368,
+      "own_gate_new": 102,
+      "no_own_gate_change": 22
+    },
+    {
+      "crews": 2,
+      "metric": "lost_on_time",
+      "count": 26,
+      "all_jobs": 10368,
+      "own_gate_new": 3,
+      "no_own_gate_change": 23
+    },
+    {
+      "crews": 2,
+      "metric": "newly_completed",
+      "count": 60,
+      "all_jobs": 10368,
+      "own_gate_new": 40,
+      "no_own_gate_change": 20
+    },
+    {
+      "crews": 2,
+      "metric": "newly_cancelled",
+      "count": 15,
+      "all_jobs": 10368,
+      "own_gate_new": 4,
+      "no_own_gate_change": 11
+    }
+  ],
+  "exact": [
+    {
+      "crews": 1,
+      "pairs": 384,
+      "mean_short": 27.890625,
+      "mean_long": 26.627604166666668,
+      "mean_gain": 1.2630208333333333,
+      "strictly_better": 38,
+      "equal": 346,
+      "worse": 0,
+      "disjoint_first": 3,
+      "changed_set": 11,
+      "online_change_mean": 1.1119791666666667,
+      "short_online_opt_hits": 310,
+      "long_online_opt_hits": 308
+    },
+    {
+      "crews": 2,
+      "pairs": 384,
+      "mean_short": 18.8203125,
+      "mean_long": 18.276041666666668,
+      "mean_gain": 0.5442708333333334,
+      "strictly_better": 21,
+      "equal": 363,
+      "worse": 0,
+      "disjoint_first": null,
+      "changed_set": null,
+      "online_change_mean": 0.4505208333333333,
+      "short_online_opt_hits": 318,
+      "long_online_opt_hits": 306
+    }
+  ],
+  "examples": {
+    "first_change_and_rescue": {
+      "job": {
+        "network": "SERIAL_N16_R11",
+        "family": "SERIAL",
+        "n": 16,
+        "rep": 11,
+        "tape": 300,
+        "crews": 1,
+        "job_id": 11,
+        "type": 13,
+        "arrival": 10,
+        "work": 4,
+        "soft": 18,
+        "hard": 22,
+        "weight": 2,
+        "primary": 5,
+        "backup_nodes": "6+7",
+        "capacity": 125,
+        "source_handoff_ticks": 600,
+        "source_latency_ticks": 40,
+        "gate_short": 0,
+        "gate_long": 0,
+        "S_status": "cancelled",
+        "S_start": null,
+        "S_finish": null,
+        "S_provider": null,
+        "S_standby": null,
+        "F_status": "cancelled",
+        "F_start": null,
+        "F_finish": null,
+        "F_provider": null,
+        "F_standby": null,
+        "C_status": "cancelled",
+        "C_start": null,
+        "C_finish": null,
+        "C_provider": null,
+        "C_standby": null,
+        "L_status": "on_time",
+        "L_start": 11.0,
+        "L_finish": 15.0,
+        "L_provider": 5.0,
+        "L_standby": 0.0,
+        "changed_first": 1,
+        "short_first": "1",
+        "long_first": "0",
+        "loss_saved": 2.0,
+        "family_rank": 0
+      },
+      "repair_times": [
+        3,
+        8,
+        6,
+        8
+      ],
+      "actions": {
+        "S": {
+          "repairs": [
+            [
+              0,
+              "start",
+              1,
+              0
+            ],
+            [
+              8,
+              "start",
+              0,
+              1
+            ],
+            [
+              11,
+              "start",
+              3,
+              0
+            ],
+            [
+              19,
+              "start",
+              2,
+              0
+            ]
+          ],
+          "services": [
+            [
+              0,
+              "serve",
+              2,
+              15,
+              4,
+              0
+            ],
+            [
+              0,
+              "serve",
+              1,
+              8,
+              5,
+              0
+            ],
+            [
+              2,
+              "serve",
+              8,
+              14,
+              8,
+              1
+            ],
+            [
+              4,
+              "serve",
+              5,
+              15,
+              8,
+              0
+            ],
+            [
+              8,
+              "serve",
+              9,
+              4,
+              12,
+              0
+            ],
+            [
+              8,
+              "serve",
+              4,
+              15,
+              12,
+              0
+            ],
+            [
+              11,
+              "serve",
+              0,
+              1,
+              16,
+              0
+            ],
+            [
+              12,
+              "serve",
+              7,
+              15,
+              16,
+              0
+            ],
+            [
+              16,
+              "serve",
+              6,
+              15,
+              20,
+              0
+            ],
+            [
+              17,
+              "serve",
+              10,
+              4,
+              21,
+              0
+            ],
+            [
+              18,
+              "serve",
+              3,
+              12,
+              23,
+              0
+            ]
+          ]
+        },
+        "F": {
+          "repairs": [
+            [
+              0,
+              "start",
+              1,
+              0
+            ],
+            [
+              8,
+              "start",
+              0,
+              1
+            ],
+            [
+              11,
+              "start",
+              3,
+              0
+            ],
+            [
+              19,
+              "start",
+              2,
+              0
+            ]
+          ],
+          "services": [
+            [
+              0,
+              "serve",
+              2,
+              15,
+              4,
+              0
+            ],
+            [
+              0,
+              "serve",
+              1,
+              8,
+              5,
+              0
+            ],
+            [
+              2,
+              "serve",
+              8,
+              14,
+              8,
+              1
+            ],
+            [
+              4,
+              "serve",
+              5,
+              15,
+              8,
+              0
+            ],
+            [
+              8,
+              "serve",
+              9,
+              4,
+              12,
+              0
+            ],
+            [
+              8,
+              "serve",
+              4,
+              15,
+              12,
+              0
+            ],
+            [
+              11,
+              "serve",
+              0,
+              1,
+              16,
+              0
+            ],
+            [
+              12,
+              "serve",
+              7,
+              15,
+              16,
+              0
+            ],
+            [
+              13,
+              "serve",
+              6,
+              14,
+              19,
+              1
+            ],
+            [
+              17,
+              "serve",
+              10,
+              4,
+              21,
+              0
+            ],
+            [
+              18,
+              "serve",
+              3,
+              12,
+              23,
+              0
+            ]
+          ]
+        },
+        "C": {
+          "repairs": [
+            [
+              0,
+              "start",
+              1,
+              1
+            ],
+            [
+              8,
+              "start",
+              0,
+              1
+            ],
+            [
+              11,
+              "start",
+              3,
+              0
+            ],
+            [
+              19,
+              "start",
+              2,
+              0
+            ]
+          ],
+          "services": [
+            [
+              0,
+              "serve",
+              2,
+              15,
+              4,
+              0
+            ],
+            [
+              0,
+              "serve",
+              1,
+              8,
+              5,
+              0
+            ],
+            [
+              4,
+              "serve",
+              8,
+              15,
+              8,
+              0
+            ],
+            [
+              8,
+              "serve",
+              5,
+              15,
+              12,
+              0
+            ],
+            [
+              8,
+              "serve",
+              9,
+              4,
+              12,
+              0
+            ],
+            [
+              11,
+              "serve",
+              0,
+              1,
+              16,
+              0
+            ],
+            [
+              11,
+              "serve",
+              4,
+              14,
+              17,
+              1
+            ],
+            [
+              12,
+              "serve",
+              7,
+              15,
+              16,
+              0
+            ],
+            [
+              16,
+              "serve",
+              6,
+              15,
+              20,
+              0
+            ],
+            [
+              17,
+              "serve",
+              10,
+              4,
+              21,
+              0
+            ],
+            [
+              18,
+              "serve",
+              3,
+              12,
+              23,
+              0
+            ]
+          ]
+        },
+        "L": {
+          "repairs": [
+            [
+              0,
+              "start",
+              0,
+              1
+            ],
+            [
+              3,
+              "start",
+              3,
+              1
+            ],
+            [
+              11,
+              "start",
+              1,
+              0
+            ],
+            [
+              19,
+              "start",
+              2,
+              0
+            ]
+          ],
+          "services": [
+            [
+              0,
+              "serve",
+              2,
+              15,
+              4,
+              0
+            ],
+            [
+              0,
+              "serve",
+              1,
+              8,
+              5,
+              0
+            ],
+            [
+              3,
+              "serve",
+              0,
+              1,
+              8,
+              0
+            ],
+            [
+              4,
+              "serve",
+              8,
+              15,
+              8,
+              0
+            ],
+            [
+              8,
+              "serve",
+              5,
+              15,
+              12,
+              0
+            ],
+            [
+              11,
+              "serve",
+              4,
+              14,
+              17,
+              1
+            ],
+            [
+              11,
+              "serve",
+              11,
+              5,
+              15,
+              0
+            ],
+            [
+              12,
+              "serve",
+              7,
+              15,
+              16,
+              0
+            ],
+            [
+              16,
+              "serve",
+              6,
+              15,
+              20,
+              0
+            ],
+            [
+              18,
+              "serve",
+              3,
+              12,
+              23,
+              0
+            ],
+            [
+              19,
+              "serve",
+              10,
+              4,
+              23,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "first_adverse": {
+      "job": {
+        "network": "SERIAL_N16_R10",
+        "family": "SERIAL",
+        "n": 16,
+        "rep": 10,
+        "tape": 301,
+        "crews": 1,
+        "job_id": 8,
+        "type": 3,
+        "arrival": 5,
+        "work": 5,
+        "soft": 17,
+        "hard": 22,
+        "weight": 1,
+        "primary": 15,
+        "backup_nodes": "13+14",
+        "capacity": 75,
+        "source_handoff_ticks": 600,
+        "source_latency_ticks": 100,
+        "gate_short": 0,
+        "gate_long": 0,
+        "S_status": "on_time",
+        "S_start": 8.0,
+        "S_finish": 13.0,
+        "S_provider": 15.0,
+        "S_standby": 0.0,
+        "F_status": "late",
+        "F_start": 14.0,
+        "F_finish": 19.0,
+        "F_provider": 15.0,
+        "F_standby": 0.0,
+        "C_status": "late",
+        "C_start": 14.0,
+        "C_finish": 19.0,
+        "C_provider": 15.0,
+        "C_standby": 0.0,
+        "L_status": "late",
+        "L_start": 14.0,
+        "L_finish": 19.0,
+        "L_provider": 15.0,
+        "L_standby": 0.0,
+        "changed_first": 0,
+        "short_first": "0",
+        "long_first": "0",
+        "loss_saved": 11.0,
+        "family_rank": 0
+      },
+      "repair_times": [
+        8,
+        5,
+        7,
+        8
+      ],
+      "actions": {
+        "S": {
+          "repairs": [
+            [
+              0,
+              "start",
+              0,
+              1
+            ],
+            [
+              8,
+              "start",
+              1,
+              0
+            ],
+            [
+              13,
+              "start",
+              2,
+              0
+            ],
+            [
+              20,
+              "start",
+              3,
+              0
+            ]
+          ],
+          "services": [
+            [
+              8,
+              "serve",
+              0,
+              9,
+              13,
+              0
+            ],
+            [
+              8,
+              "serve",
+              8,
+              15,
+              13,
+              0
+            ],
+            [
+              13,
+              "serve",
+              6,
+              8,
+              18,
+              0
+            ],
+            [
+              18,
+              "serve",
+              5,
+              15,
+              23,
+              0
+            ],
+            [
+              18,
+              "serve",
+              7,
+              8,
+              23,
+              0
+            ],
+            [
+              20,
+              "serve",
+              3,
+              12,
+              24,
+              0
+            ],
+            [
+              28,
+              "serve",
+              10,
+              2,
+              33,
+              0
+            ]
+          ]
+        },
+        "F": {
+          "repairs": [
+            [
+              0,
+              "start",
+              0,
+              1
+            ],
+            [
+              8,
+              "start",
+              1,
+              0
+            ],
+            [
+              13,
+              "start",
+              2,
+              0
+            ],
+            [
+              20,
+              "start",
+              3,
+              0
+            ]
+          ],
+          "services": [
+            [
+              8,
+              "serve",
+              4,
+              15,
+              14,
+              1
+            ],
+            [
+              8,
+              "serve",
+              0,
+              9,
+              13,
+              0
+            ],
+            [
+              13,
+              "serve",
+              6,
+              8,
+              18,
+              0
+            ],
+            [
+              14,
+              "serve",
+              8,
+              15,
+              19,
+              0
+            ],
+            [
+              18,
+              "serve",
+              7,
+              8,
+              23,
+              0
+            ],
+            [
+              19,
+              "serve",
+              5,
+              15,
+              24,
+              0
+            ],
+            [
+              20,
+              "serve",
+              3,
+              12,
+              24,
+              0
+            ],
+            [
+              28,
+              "serve",
+              10,
+              2,
+              33,
+              0
+            ]
+          ]
+        },
+        "C": {
+          "repairs": [
+            [
+              0,
+              "start",
+              0,
+              1
+            ],
+            [
+              8,
+              "start",
+              1,
+              0
+            ],
+            [
+              13,
+              "start",
+              2,
+              0
+            ],
+            [
+              20,
+              "start",
+              3,
+              0
+            ]
+          ],
+          "services": [
+            [
+              8,
+              "serve",
+              4,
+              15,
+              14,
+              1
+            ],
+            [
+              8,
+              "serve",
+              0,
+              9,
+              13,
+              0
+            ],
+            [
+              13,
+              "serve",
+              6,
+              8,
+              18,
+              0
+            ],
+            [
+              14,
+              "serve",
+              8,
+              15,
+              19,
+              0
+            ],
+            [
+              18,
+              "serve",
+              7,
+              8,
+              23,
+              0
+            ],
+            [
+              19,
+              "serve",
+              5,
+              15,
+              24,
+              0
+            ],
+            [
+              20,
+              "serve",
+              3,
+              12,
+              24,
+              0
+            ],
+            [
+              28,
+              "serve",
+              10,
+              2,
+              33,
+              0
+            ]
+          ]
+        },
+        "L": {
+          "repairs": [
+            [
+              0,
+              "start",
+              0,
+              1
+            ],
+            [
+              8,
+              "start",
+              1,
+              0
+            ],
+            [
+              13,
+              "start",
+              2,
+              0
+            ],
+            [
+              20,
+              "start",
+              3,
+              0
+            ]
+          ],
+          "services": [
+            [
+              8,
+              "serve",
+              4,
+              15,
+              14,
+              1
+            ],
+            [
+              8,
+              "serve",
+              0,
+              9,
+              13,
+              0
+            ],
+            [
+              13,
+              "serve",
+              6,
+              8,
+              18,
+              0
+            ],
+            [
+              14,
+              "serve",
+              8,
+              15,
+              19,
+              0
+            ],
+            [
+              18,
+              "serve",
+              7,
+              8,
+              23,
+              0
+            ],
+            [
+              19,
+              "serve",
+              5,
+              15,
+              24,
+              0
+            ],
+            [
+              20,
+              "serve",
+              3,
+              12,
+              24,
+              0
+            ],
+            [
+              28,
+              "serve",
+              10,
+              2,
+              33,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "first_direct_new_standby": {
+      "job": {
+        "network": "SERIAL_N16_R10",
+        "family": "SERIAL",
+        "n": 16,
+        "rep": 10,
+        "tape": 302,
+        "crews": 1,
+        "job_id": 2,
+        "type": 5,
+        "arrival": 0,
+        "work": 5,
+        "soft": 12,
+        "hard": 17,
+        "weight": 1,
+        "primary": 5,
+        "backup_nodes": "4+6",
+        "capacity": 125,
+        "source_handoff_ticks": 100,
+        "source_latency_ticks": 100,
+        "gate_short": 0,
+        "gate_long": 1,
+        "S_status": "late",
+        "S_start": 8.0,
+        "S_finish": 13.0,
+        "S_provider": 5.0,
+        "S_standby": 0.0,
+        "F_status": "on_time",
+        "F_start": 0.0,
+        "F_finish": 7.0,
+        "F_provider": 4.0,
+        "F_standby": 1.0,
+        "C_status": "on_time",
+        "C_start": 0.0,
+        "C_finish": 7.0,
+        "C_provider": 4.0,
+        "C_standby": 1.0,
+        "L_status": "on_time",
+        "L_start": 0.0,
+        "L_finish": 7.0,
+        "L_provider": 4.0,
+        "L_standby": 1.0,
+        "changed_first": 0,
+        "short_first": "0",
+        "long_first": "0",
+        "loss_saved": 0.0,
+        "family_rank": 0
+      },
+      "repair_times": [
+        8,
+        5,
+        5,
+        5
+      ],
+      "actions": {
+        "S": {
+          "repairs": [
+            [
+              0,
+              "start",
+              0,
+              0
+            ],
+            [
+              8,
+              "start",
+              2,
+              0
+            ],
+            [
+              13,
+              "start",
+              1,
+              0
+            ],
+            [
+              18,
+              "start",
+              3,
+              0
+            ]
+          ],
+          "services": [
+            [
+              8,
+              "serve",
+              1,
+              7,
+              12,
+              0
+            ],
+            [
+              8,
+              "serve",
+              10,
+              15,
+              12,
+              0
+            ],
+            [
+              8,
+              "serve",
+              2,
+              5,
+              13,
+              0
+            ],
+            [
+              8,
+              "serve",
+              4,
+              9,
+              12,
+              0
+            ],
+            [
+              11,
+              "serve",
+              5,
+              4,
+              16,
+              0
+            ],
+            [
+              12,
+              "serve",
+              11,
+              9,
+              16,
+              0
+            ],
+            [
+              14,
+              "serve",
+              8,
+              12,
+              19,
+              0
+            ],
+            [
+              15,
+              "serve",
+              7,
+              5,
+              20,
+              0
+            ],
+            [
+              16,
+              "serve",
+              9,
+              9,
+              20,
+              0
+            ],
+            [
+              16,
+              "serve",
+              6,
+              2,
+              21,
+              0
+            ],
+            [
+              18,
+              "serve",
+              3,
+              14,
+              22,
+              0
+            ]
+          ]
+        },
+        "F": {
+          "repairs": [
+            [
+              0,
+              "start",
+              0,
+              0
+            ],
+            [
+              8,
+              "start",
+              2,
+              0
+            ],
+            [
+              13,
+              "start",
+              1,
+              0
+            ],
+            [
+              18,
+              "start",
+              3,
+              0
+            ]
+          ],
+          "services": [
+            [
+              0,
+              "serve",
+              2,
+              4,
+              7,
+              1
+            ],
+            [
+              8,
+              "serve",
+              1,
+              7,
+              12,
+              0
+            ],
+            [
+              8,
+              "serve",
+              10,
+              15,
+              12,
+              0
+            ],
+            [
+              8,
+              "serve",
+              4,
+              9,
+              12,
+              0
+            ],
+            [
+              11,
+              "serve",
+              5,
+              4,
+              16,
+              0
+            ],
+            [
+              12,
+              "serve",
+              11,
+              9,
+              16,
+              0
+            ],
+            [
+              14,
+              "serve",
+              8,
+              12,
+              19,
+              0
+            ],
+            [
+              15,
+              "serve",
+              7,
+              5,
+              20,
+              0
+            ],
+            [
+              16,
+              "serve",
+              9,
+              9,
+              20,
+              0
+            ],
+            [
+              16,
+              "serve",
+              6,
+              2,
+              21,
+              0
+            ],
+            [
+              18,
+              "serve",
+              3,
+              14,
+              22,
+              0
+            ]
+          ]
+        },
+        "C": {
+          "repairs": [
+            [
+              0,
+              "start",
+              0,
+              1
+            ],
+            [
+              8,
+              "start",
+              2,
+              0
+            ],
+            [
+              13,
+              "start",
+              1,
+              1
+            ],
+            [
+              18,
+              "start",
+              3,
+              0
+            ]
+          ],
+          "services": [
+            [
+              0,
+              "serve",
+              2,
+              4,
+              7,
+              1
+            ],
+            [
+              8,
+              "serve",
+              1,
+              7,
+              12,
+              0
+            ],
+            [
+              8,
+              "serve",
+              10,
+              15,
+              12,
+              0
+            ],
+            [
+              8,
+              "serve",
+              4,
+              9,
+              12,
+              0
+            ],
+            [
+              11,
+              "serve",
+              5,
+              4,
+              16,
+              0
+            ],
+            [
+              12,
+              "serve",
+              11,
+              9,
+              16,
+              0
+            ],
+            [
+              14,
+              "serve",
+              8,
+              12,
+              19,
+              0
+            ],
+            [
+              15,
+              "serve",
+              7,
+              5,
+              20,
+              0
+            ],
+            [
+              16,
+              "serve",
+              9,
+              9,
+              20,
+              0
+            ],
+            [
+              16,
+              "serve",
+              6,
+              2,
+              21,
+              0
+            ],
+            [
+              18,
+              "serve",
+              3,
+              14,
+              22,
+              0
+            ]
+          ]
+        },
+        "L": {
+          "repairs": [
+            [
+              0,
+              "start",
+              0,
+              1
+            ],
+            [
+              8,
+              "start",
+              2,
+              0
+            ],
+            [
+              13,
+              "start",
+              1,
+              1
+            ],
+            [
+              18,
+              "start",
+              3,
+              0
+            ]
+          ],
+          "services": [
+            [
+              0,
+              "serve",
+              2,
+              4,
+              7,
+              1
+            ],
+            [
+              8,
+              "serve",
+              1,
+              7,
+              12,
+              0
+            ],
+            [
+              8,
+              "serve",
+              10,
+              15,
+              12,
+              0
+            ],
+            [
+              8,
+              "serve",
+              4,
+              9,
+              12,
+              0
+            ],
+            [
+              11,
+              "serve",
+              5,
+              4,
+              16,
+              0
+            ],
+            [
+              12,
+              "serve",
+              11,
+              9,
+              16,
+              0
+            ],
+            [
+              14,
+              "serve",
+              8,
+              12,
+              19,
+              0
+            ],
+            [
+              15,
+              "serve",
+              7,
+              5,
+              20,
+              0
+            ],
+            [
+              16,
+              "serve",
+              9,
+              9,
+              20,
+              0
+            ],
+            [
+              16,
+              "serve",
+              6,
+              2,
+              21,
+              0
+            ],
+            [
+              18,
+              "serve",
+              3,
+              14,
+              22,
+              0
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "optimal_first_examples": [
+    {
+      "network": "SERIAL_N32_R14",
+      "family": "SERIAL",
+      "n": 32,
+      "rep": 14,
+      "tape": 392,
+      "crews": 1,
+      "short_opt": 20.0,
+      "short_integer_check": 20.0,
+      "short_online": 20.0,
+      "short_optimal_first": "0",
+      "short_cost_by_first": "20|51|30",
+      "long_opt": 11.0,
+      "long_integer_check": 11.0,
+      "long_online": 11.0,
+      "long_optimal_first": "2",
+      "long_cost_by_first": "13|32|11",
+      "disjoint_optimal_first": 1.0,
+      "changed_optimal_first_set": 1.0
+    },
+    {
+      "network": "HUB_N16_R17",
+      "family": "HUB",
+      "n": 16,
+      "rep": 17,
+      "tape": 395,
+      "crews": 1,
+      "short_opt": 28.0,
+      "short_integer_check": 28.0,
+      "short_online": 29.0,
+      "short_optimal_first": "0",
+      "short_cost_by_first": "28|29|29",
+      "long_opt": 10.0,
+      "long_integer_check": 10.0,
+      "long_online": 10.0,
+      "long_optimal_first": "2",
+      "long_cost_by_first": "28|13|10",
+      "disjoint_optimal_first": 1.0,
+      "changed_optimal_first_set": 1.0
+    }
+  ],
+  "verification": {
+    "anchor": {
+      "N": 432,
+      "first": 50,
+      "sequence": 115,
+      "totals": [
+        33391.5,
+        24232.5,
+        31418.5,
+        18680.5
+      ],
+      "means": [
+        77.29513888888889,
+        56.09375,
+        72.72800925925925,
+        43.241898148148145
+      ],
+      "cells": [
+        "off1",
+        "on1",
+        "mix1",
+        "mix2"
+      ]
+    },
+    "checks": {
+      "plateau": 1728,
+      "lowcap": 288,
+      "sham": 288,
+      "endpoint_constraints": 21696,
+      "conditional_exact": 2304
+    },
+    "sweep": 15552,
+    "primary_pairs": 1728,
+    "requests": 20736,
+    "exact_pairs": 768,
+    "engine_sha256": "e468dad81c6febc0381ff73c0dfc9dbbc326233152bd9c0fd6e78a2e157df6a3",
+    "protocol_sha256": "5b7e686d1eddcd432413a2db1c5e1302e4cae86bd40a6cc07c8201958870e6cd"
+  },
+  "bootstrap": {
+    "seed": 202611293,
+    "draws": 5000,
+    "clusters": 144,
+    "strata": 12
+  }
+}

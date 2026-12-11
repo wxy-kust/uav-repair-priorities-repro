@@ -1,0 +1,493 @@
+{
+  "mission": {
+    "arrival": 1000,
+    "transaction_request": 600,
+    "transaction_action_duration": 40,
+    "transaction_deadline": 800,
+    "data_packet_period": 40,
+    "demand": 100
+  },
+  "units": "integer ticks; planned mission arrival=1000; no conversion to SITL seconds",
+  "configs": [
+    {
+      "id": "test_000",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 100,
+      "freshness": 180,
+      "standby_capacity": 75,
+      "latency": 40
+    },
+    {
+      "id": "test_001",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 100,
+      "freshness": 180,
+      "standby_capacity": 75,
+      "latency": 100
+    },
+    {
+      "id": "test_002",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 100,
+      "freshness": 180,
+      "standby_capacity": 125,
+      "latency": 40
+    },
+    {
+      "id": "test_003",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 100,
+      "freshness": 180,
+      "standby_capacity": 125,
+      "latency": 100
+    },
+    {
+      "id": "test_004",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 100,
+      "freshness": 380,
+      "standby_capacity": 75,
+      "latency": 40
+    },
+    {
+      "id": "test_005",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 100,
+      "freshness": 380,
+      "standby_capacity": 75,
+      "latency": 100
+    },
+    {
+      "id": "test_006",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 100,
+      "freshness": 380,
+      "standby_capacity": 125,
+      "latency": 40
+    },
+    {
+      "id": "test_007",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 100,
+      "freshness": 380,
+      "standby_capacity": 125,
+      "latency": 100
+    },
+    {
+      "id": "test_008",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 350,
+      "freshness": 180,
+      "standby_capacity": 75,
+      "latency": 40
+    },
+    {
+      "id": "test_009",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 350,
+      "freshness": 180,
+      "standby_capacity": 75,
+      "latency": 100
+    },
+    {
+      "id": "test_010",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 350,
+      "freshness": 180,
+      "standby_capacity": 125,
+      "latency": 40
+    },
+    {
+      "id": "test_011",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 350,
+      "freshness": 180,
+      "standby_capacity": 125,
+      "latency": 100
+    },
+    {
+      "id": "test_012",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 350,
+      "freshness": 380,
+      "standby_capacity": 75,
+      "latency": 40
+    },
+    {
+      "id": "test_013",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 350,
+      "freshness": 380,
+      "standby_capacity": 75,
+      "latency": 100
+    },
+    {
+      "id": "test_014",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 350,
+      "freshness": 380,
+      "standby_capacity": 125,
+      "latency": 40
+    },
+    {
+      "id": "test_015",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 350,
+      "freshness": 380,
+      "standby_capacity": 125,
+      "latency": 100
+    },
+    {
+      "id": "test_016",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 600,
+      "freshness": 180,
+      "standby_capacity": 75,
+      "latency": 40
+    },
+    {
+      "id": "test_017",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 600,
+      "freshness": 180,
+      "standby_capacity": 75,
+      "latency": 100
+    },
+    {
+      "id": "test_018",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 600,
+      "freshness": 180,
+      "standby_capacity": 125,
+      "latency": 40
+    },
+    {
+      "id": "test_019",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 600,
+      "freshness": 180,
+      "standby_capacity": 125,
+      "latency": 100
+    },
+    {
+      "id": "test_020",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 600,
+      "freshness": 380,
+      "standby_capacity": 75,
+      "latency": 40
+    },
+    {
+      "id": "test_021",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 600,
+      "freshness": 380,
+      "standby_capacity": 75,
+      "latency": 100
+    },
+    {
+      "id": "test_022",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 600,
+      "freshness": 380,
+      "standby_capacity": 125,
+      "latency": 40
+    },
+    {
+      "id": "test_023",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 200,
+      "switch_delay": 600,
+      "freshness": 380,
+      "standby_capacity": 125,
+      "latency": 100
+    },
+    {
+      "id": "test_024",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 100,
+      "freshness": 180,
+      "standby_capacity": 75,
+      "latency": 40
+    },
+    {
+      "id": "test_025",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 100,
+      "freshness": 180,
+      "standby_capacity": 75,
+      "latency": 100
+    },
+    {
+      "id": "test_026",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 100,
+      "freshness": 180,
+      "standby_capacity": 125,
+      "latency": 40
+    },
+    {
+      "id": "test_027",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 100,
+      "freshness": 180,
+      "standby_capacity": 125,
+      "latency": 100
+    },
+    {
+      "id": "test_028",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 100,
+      "freshness": 380,
+      "standby_capacity": 75,
+      "latency": 40
+    },
+    {
+      "id": "test_029",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 100,
+      "freshness": 380,
+      "standby_capacity": 75,
+      "latency": 100
+    },
+    {
+      "id": "test_030",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 100,
+      "freshness": 380,
+      "standby_capacity": 125,
+      "latency": 40
+    },
+    {
+      "id": "test_031",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 100,
+      "freshness": 380,
+      "standby_capacity": 125,
+      "latency": 100
+    },
+    {
+      "id": "test_032",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 350,
+      "freshness": 180,
+      "standby_capacity": 75,
+      "latency": 40
+    },
+    {
+      "id": "test_033",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 350,
+      "freshness": 180,
+      "standby_capacity": 75,
+      "latency": 100
+    },
+    {
+      "id": "test_034",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 350,
+      "freshness": 180,
+      "standby_capacity": 125,
+      "latency": 40
+    },
+    {
+      "id": "test_035",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 350,
+      "freshness": 180,
+      "standby_capacity": 125,
+      "latency": 100
+    },
+    {
+      "id": "test_036",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 350,
+      "freshness": 380,
+      "standby_capacity": 75,
+      "latency": 40
+    },
+    {
+      "id": "test_037",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 350,
+      "freshness": 380,
+      "standby_capacity": 75,
+      "latency": 100
+    },
+    {
+      "id": "test_038",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 350,
+      "freshness": 380,
+      "standby_capacity": 125,
+      "latency": 40
+    },
+    {
+      "id": "test_039",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 350,
+      "freshness": 380,
+      "standby_capacity": 125,
+      "latency": 100
+    },
+    {
+      "id": "test_040",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 600,
+      "freshness": 180,
+      "standby_capacity": 75,
+      "latency": 40
+    },
+    {
+      "id": "test_041",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 600,
+      "freshness": 180,
+      "standby_capacity": 75,
+      "latency": 100
+    },
+    {
+      "id": "test_042",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 600,
+      "freshness": 180,
+      "standby_capacity": 125,
+      "latency": 40
+    },
+    {
+      "id": "test_043",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 600,
+      "freshness": 180,
+      "standby_capacity": 125,
+      "latency": 100
+    },
+    {
+      "id": "test_044",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 600,
+      "freshness": 380,
+      "standby_capacity": 75,
+      "latency": 40
+    },
+    {
+      "id": "test_045",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 600,
+      "freshness": 380,
+      "standby_capacity": 75,
+      "latency": 100
+    },
+    {
+      "id": "test_046",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 600,
+      "freshness": 380,
+      "standby_capacity": 125,
+      "latency": 40
+    },
+    {
+      "id": "test_047",
+      "split": "test",
+      "mode": "continuous_data",
+      "fault_time": 800,
+      "switch_delay": 600,
+      "freshness": 380,
+      "standby_capacity": 125,
+      "latency": 100
+    }
+  ]
+}

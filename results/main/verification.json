@@ -1,0 +1,38 @@
+{
+  "anchor": {
+    "N": 432,
+    "first": 50,
+    "sequence": 115,
+    "totals": [
+      33391.5,
+      24232.5,
+      31418.5,
+      18680.5
+    ],
+    "means": [
+      77.29513888888889,
+      56.09375,
+      72.72800925925925,
+      43.241898148148145
+    ],
+    "cells": [
+      "off1",
+      "on1",
+      "mix1",
+      "mix2"
+    ]
+  },
+  "checks": {
+    "plateau": 1728,
+    "lowcap": 288,
+    "sham": 288,
+    "endpoint_constraints": 21696,
+    "conditional_exact": 2304
+  },
+  "sweep": 15552,
+  "primary_pairs": 1728,
+  "requests": 20736,
+  "exact_pairs": 768,
+  "engine_sha256": "e468dad81c6febc0381ff73c0dfc9dbbc326233152bd9c0fd6e78a2e157df6a3",
+  "protocol_sha256": "5b7e686d1eddcd432413a2db1c5e1302e4cae86bd40a6cc07c8201958870e6cd"
+}

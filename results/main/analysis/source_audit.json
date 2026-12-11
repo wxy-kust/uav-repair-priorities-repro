@@ -1,0 +1,40 @@
+{
+  "matching_networks": 240,
+  "direct_inventory_networks": 160,
+  "regenerated_networks": 80,
+  "stage_provider_triples": 5760,
+  "test_profiles": 48,
+  "test_levels": [
+    120,
+    139,
+    140,
+    141,
+    180,
+    199,
+    200,
+    201,
+    380,
+    389,
+    390,
+    391,
+    449,
+    450,
+    451,
+    639,
+    640,
+    641,
+    699,
+    700,
+    701
+  ],
+  "qualification_boundaries": [
+    140,
+    200,
+    390,
+    450,
+    640,
+    700
+  ],
+  "independent_packet_replays": 1008,
+  "disagreements": 0
+}

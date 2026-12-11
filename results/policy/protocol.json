@@ -1,0 +1,19 @@
+{
+  "dev": "rep 0–7; one tape; mix1 and on2",
+  "test": "rep 8–19; 3 tapes per network per cell",
+  "M": [
+    2,
+    6,
+    12
+  ],
+  "primary": "paired mean CE_joint minus SAA_joint in six balanced main cells; 4000 family × size stratified network bootstrap replicates",
+  "objective": "20 per cancellation, priority-specific tardiness, 1 per standby use, 0.5 per occupied crew-slot",
+  "forecast": "Public total count and arrival horizon; nominal iid arrival times uniform after t=0, types by layer weights 1:2:3:4, class A probability 1/2. Same forecasts under distribution shift.",
+  "publicInformation": "Network, disturbed functions, nominal repair times, standby qualification and switching duration known; individual future requests and realized repair durations hidden.",
+  "lookahead": "Search ordered first two pending starts, shortest-duration suffix, two standby dispatch modes. Future demand in CE represented by one deterministic stratified stream; SAA uses common random forecast paths. Proxy schedule has serial earliest feasible reservations in due-date order.",
+  "objectiveBasis": "relative points per scenario; stage-level requests, not aircraft-level end-to-end success",
+  "exact": "Offline exhaustive schedule search for 3 repairs and 5 requests, separate tapes; independent integer-time verification on a subset.",
+  "tuning": "minimize development mean cost; smaller M breaks exact ties",
+  "simulation": "one simulated minute per slot; period, freshness and latency remain in original ticks; indefinite uninterrupted handoff gate",
+  "crossing": "time zero civil service outage; nonurgent single-area point-to-point request boundary"
+}

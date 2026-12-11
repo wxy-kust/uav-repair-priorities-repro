@@ -1,0 +1,10 @@
+{
+  "audited_runs": 43632,
+  "exact_cases": 48,
+  "independent_exact_disagreements": 0,
+  "unchanged_prefix_checks": 504,
+  "network_controls": 160,
+  "family_size_mean_checks": 12,
+  "static_formula_checks": 295680,
+  "source": "same nominal protocol, disjoint development and evaluation tapes"
+}

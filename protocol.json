@@ -1,0 +1,20 @@
+{
+  "design": "Paper 3 supplementary experiment on the maximum admissible age of backup data, v3.0",
+  "status": "Internal specification written before running these new event streams; not publicly preregistered.",
+  "main_contrast": {"short":180,"long":380,"unit":"source clock ticks","primary_stratum":"one crew","primary_outcome":"mean per-incident loss at short minus long validity","primary_mechanism":"fraction of paired incidents with a different first repair at one crew"},
+  "secondary": "Two crews, first simultaneous repair set, full sequence of launch batches, all-request soft/hard deadline transitions, stage-level completion and loss, conditional dispatch/repair response and optimum comparisons.",
+  "levels":[120,140,180,200,380,390,450,640,700],
+  "negative_controls":["200 and 380 yield identical gate vectors, schedules and job events under the specified input grid","when every interface has insufficient capacity, altering validity 180 to 380 has no effect"],
+  "time_rule":"Max admissible age L in source ticks. Eligible if and only if standby capacity >= demand and max(handoff delay + delivery latency, period + delivery latency) <= L. Boundaries inclusive. Source period 40, unit demand 100. Request-level rerouting overhead = two simulation minutes in all arms. Ticks and minutes never converted.",
+  "paired_design":"One fixed underlying set of 24 task-stage interfaces per network and event tape, with one primary and two candidate standby providers each. Override only L, uniformly across interfaces, keep timing components, offered capacity, faults, demand streams, actual and nominal repair times, costs, reserve seat, physical seats and policy random numbers fixed within crew stratum. Physical standby count and capacity do not change.",
+  "network_split":"Six archived families by two sizes (16/32). Only test-network replicates 8 through 19; 144 networks. Prior tuning remains fixed at 12 forecast paths.",
+  "tapes":[300,301,302,303,304,305],
+  "crews":[1,2],
+  "case_sizes":"12 requests and four direct repair jobs per main incident. Offline small instances use five requests and three repair jobs.",
+  "counterfactual_path":["S: fully adaptive at 180","F: physical L=380, replay S repair plans and S rerouting modes at matching decision epochs, with the actual long-validity queue","C: physical L=380, replay S repair plans, reoptimize only rerouting mode","L: fully adaptive at 380. S-F + F-C + C-L is an exact path-specific decomposition, not a unique causal attribution."],
+  "exact_small":{"replicates":[8,11,14,17],"tapes":[390,391,392,393,394,395,396,397],"crews":[1,2],"levels":[180,380],"checks":"per-instance independent exact objective calculations by earliest-feasible ordering and integer start slots. One crew additionally conditions on each possible first job and compares full sets of optimal first jobs."},
+  "uncertainty":"5000 paired stratified network cluster bootstrap draws; within each family by size resample entire graphs (12 per stratum), retaining all six tapes and both treatments and crew counts as applicable. Network is the cluster, not a request, a tape, or a policy run. Percentile intervals are pointwise; secondary outcomes descriptive.",
+  "example_rule":"In original family order, then node count, replicate, tape and request ID, select the first one-crew pair with a changed first repair and a short-cancelled request completed on time at long validity. Prefer this intersection, otherwise first improvement with a changed first repair. Additionally record the first case with an on-time to late/cancel change.",
+  "anchors":"Before the new runs verify original off1/on1 and mix1/mix2 aggregate costs on 144 test networks and original tapes 0,1,2, plus the previously reported 50/432 first and 115/432 sequence changes between endpoints.",
+  "scope":"Synthetic civil, non-urgent, single-area point-to-point scenario. Outputs are service-stage requests, not complete flights. L is a sensitivity parameter for permitted information age, not an operational prescription."
+}

@@ -1,0 +1,9 @@
+crews,metric,count,all_jobs,own_gate_new,no_own_gate_change
+1,new_on_time,173,10368,139,34
+1,lost_on_time,64,10368,5,59
+1,newly_completed,136,10368,104,32
+1,newly_cancelled,39,10368,4,35
+2,new_on_time,124,10368,102,22
+2,lost_on_time,26,10368,3,23
+2,newly_completed,60,10368,40,20
+2,newly_cancelled,15,10368,4,11
